@@ -90,6 +90,7 @@ Version, release date and release note: [https://files.shodns.in/sho-multiresell
 - Product page: [https://shohost.com/sho-multireseller](https://shohost.com/sho-multireseller)
 - Store: [https://license.shohost.com/index.php?rp=/store/sho-multireseller](https://license.shohost.com/index.php?rp=/store/sho-multireseller)
 - Guide: [Alpha vs Master vs Super Alpha reseller](https://blog.shohost.com/alpha-vs-master-vs-super-alpha-reseller/)
+- Tutorial: [How to create Alpha, Super Alpha and Master resellers in WHM](https://blog.shohost.com/create-alpha-super-alpha-master-resellers-whm/)
 - Current version: [version.json](https://files.shodns.in/sho-multireseller/version.json)
 
 ## FAQ
@@ -100,7 +101,7 @@ WHM on its own has one reseller layer. An alpha reseller plugin such as Sho Mult
 
 ### How do I create an alpha reseller in WHM?
 
-WHM supports only one reseller layer, so you need a plugin. Install Sho MultiReseller as root, open **Plugins → Sho MultiReseller → Alpha**, then create or promote the account and set its maximum Masters, WHM resellers, cPanel accounts, disk and bandwidth pool, and ACL.
+WHM supports only one reseller layer, so you need a plugin. Install Sho MultiReseller as root, open **Plugins → Sho MultiReseller → Alpha**, then create or promote the account and set its maximum Masters, WHM resellers, cPanel accounts, disk and bandwidth pool, and ACL. Step-by-step tutorial: [How to create Alpha, Super Alpha and Master resellers in WHM](https://blog.shohost.com/create-alpha-super-alpha-master-resellers-whm/).
 
 ### Does it work with WHMCS?
 
